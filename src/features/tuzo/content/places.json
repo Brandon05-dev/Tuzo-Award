@@ -1,0 +1,66 @@
+[
+ {
+  "code": "ke",
+  "place": "Nairobi",
+  "artist": "Spartan Photography",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Nairobi_Central_Business_District_skyline_from_Uhuru_Park.jpg"
+ },
+ {
+  "code": "ug",
+  "place": "Kampala",
+  "artist": "Todd Huffman from Phoenix, AZ",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kampala_skyline.jpg"
+ },
+ {
+  "code": "tz",
+  "place": "Dar es Salaam",
+  "artist": "Ali Damji",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dar_es_Salaam_Skyline.jpg"
+ },
+ {
+  "code": "rw",
+  "place": "Kigali",
+  "artist": "Honeybarger",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kigali_skyline.jpg"
+ },
+ {
+  "code": "et",
+  "place": "Addis Ababa",
+  "artist": "DaneyWiki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AddisView_(cropped).jpg"
+ },
+ {
+  "code": "za",
+  "place": "Cape Town",
+  "artist": "Olga Ernst",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Table_Bay,_Cape_Town.jpg"
+ },
+ {
+  "code": "ng",
+  "place": "Lagos",
+  "artist": "Clara Sanchiz",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lagos_skyline.jpg"
+ },
+ {
+  "code": "gh",
+  "place": "Accra",
+  "artist": "Synth85",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Accra_Skyline_-_Ghana.jpg"
+ }
+]

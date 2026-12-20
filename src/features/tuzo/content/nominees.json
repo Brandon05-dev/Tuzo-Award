@@ -1,0 +1,2378 @@
+[
+{
+"id": "1LH2N7RB",
+"name": "Mukamana Bizimana",
+"company": "Kesho Group",
+"country": "rw",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "TPWG2LXI",
+"name": "Abena Darko",
+"company": "Mizani Group",
+"country": "gh",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "DDR924XX",
+"name": "Akosua Asante",
+"company": "Duka Works",
+"country": "gh",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "987YKUT5",
+"name": "Aisha Eze",
+"company": "Rafiki Group",
+"country": "ng",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TWPATXW1",
+"name": "Nyokabi Mwangi",
+"company": "Mbegu Holdings",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "N9I5LO0D",
+"name": "Chebet Wafula",
+"company": "Sabi Group",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "4VIMTBWY",
+"name": "Esi Darko",
+"company": "Mizani Works",
+"country": "gh",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "AHIPWPS3",
+"name": "Abena Addo",
+"company": "Tawi Works",
+"country": "gh",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "9BYKRTBA",
+"name": "Ssali Okot",
+"company": "Tumaini Ventures",
+"country": "ug",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "8RJD4BFT",
+"name": "Zainab Eze",
+"company": "Tano Ventures",
+"country": "ng",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "30PMOZ7P",
+"name": "Aisha Nwosu",
+"company": "Rangi Works",
+"country": "ng",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "MNWDCINM",
+"name": "Upendo Lyimo",
+"company": "Mavuno Group",
+"country": "tz",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "1ZLW6PBJ",
+"name": "Akinyi Wanjala",
+"company": "Hewa Ventures",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "NNR2S71Y",
+"name": "Okello Nakitende",
+"company": "Safari Works",
+"country": "ug",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "3TLLU9WL",
+"name": "Njeri Gitau",
+"company": "Ayo Group",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ENWU1T19",
+"name": "Kiprono Rotich",
+"company": "Sauti Ventures",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "YR3JY6WH",
+"name": "Mutua Koech",
+"company": "Duka Holdings",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "OFZY1M1M",
+"name": "Tumusiime Okot",
+"company": "Lumo Ventures",
+"country": "ug",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "BG15ZSOS",
+"name": "Njeri Koech",
+"company": "Asili Group",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Q3B43CML",
+"name": "Kiptoo Gitau",
+"company": "Shamba Group",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "PWB95D7P",
+"name": "Kiprono Ochieng",
+"company": "Rafiki Works",
+"country": "ke",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "IMOC5PP4",
+"name": "Uwase Bizimana",
+"company": "Safari Ventures",
+"country": "rw",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "P0V5N1UW",
+"name": "Namuli Nakitende",
+"company": "Nuru Digital",
+"country": "ug",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "947UORYT",
+"name": "Tumusiime Kyomuhendo",
+"company": "Baraka Digital",
+"country": "ug",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "RUDCUFSJ",
+"name": "Shabani Nyerere",
+"company": "Zuri Systems",
+"country": "tz",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "FYBXDURL",
+"name": "Kojo Appiah",
+"company": "Pesa Digital",
+"country": "gh",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0J1PC9UJ",
+"name": "Mandla Khumalo",
+"company": "Pesa AI",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "Y36I3S2F",
+"name": "Zanele Dlamini",
+"company": "Ubuntu Labs",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "EKTYRCI8",
+"name": "Neema Kimaro",
+"company": "Sauti AI",
+"country": "tz",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "9V2FLLDJ",
+"name": "Moraa Achieng",
+"company": "Ubuntu Digital",
+"country": "ke",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "M9K360SX",
+"name": "Abena Asante",
+"company": "Sauti Labs",
+"country": "gh",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "51B7PRG9",
+"name": "Zanele Mahlangu",
+"company": "Asili AI",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "WK5EUJTB",
+"name": "Akello Kintu",
+"company": "Tano Tech",
+"country": "ug",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "R5B2YNUX",
+"name": "Halima Ibrahim",
+"company": "Rafiki Systems",
+"country": "ng",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "4G11MYQI",
+"name": "Chebet Gitau",
+"company": "Upepo Labs",
+"country": "ke",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "DTZECCK0",
+"name": "Emeka Adeyemi",
+"company": "Hewa Digital",
+"country": "ng",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "IPTZ4SX3",
+"name": "Selam Tadesse",
+"company": "Mto Systems",
+"country": "et",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "NZJBWTN1",
+"name": "Juma Lyimo",
+"company": "Amani Labs",
+"country": "tz",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "4ASF0KLC",
+"name": "Bongani Mokoena",
+"company": "Rafiki Tech",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "W2ULV8RE",
+"name": "Sipho Nkosi",
+"company": "Kazi AI",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "LAUF8CUY",
+"name": "Ifeoma Eze",
+"company": "Tawi Labs",
+"country": "ng",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "RKZC5PQM",
+"name": "Atim Kintu",
+"company": "Tano Labs",
+"country": "ug",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "1CKWOE4R",
+"name": "Mukamana Kamanzi",
+"company": "Shamba Systems",
+"country": "rw",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "B7X3FGFB",
+"name": "Kagiso Ndlovu",
+"company": "Duka Digital",
+"country": "za",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TQIN2B27",
+"name": "Mutua Achieng",
+"company": "Mavuno Wallet",
+"country": "ke",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "KLR3N09N",
+"name": "Okello Kintu",
+"company": "Kora Money",
+"country": "ug",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "WNYGMOFR",
+"name": "Mugisha Opio",
+"company": "Sauti Capital",
+"country": "ug",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "T9W1DKC0",
+"name": "Dawit Alemu",
+"company": "Sauti Wallet",
+"country": "et",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "F13WGCQ9",
+"name": "Yaw Darko",
+"company": "Ayo Wallet",
+"country": "gh",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "JG0Q56BY",
+"name": "Ifeoma Ibrahim",
+"company": "Mizani Capital",
+"country": "ng",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "HGXQR93R",
+"name": "Funmilayo Okonkwo",
+"company": "Lumo Wallet",
+"country": "ng",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "EDQEN5VM",
+"name": "Adhiambo Koech",
+"company": "Asili Pay",
+"country": "ke",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "QRQXYDK2",
+"name": "Efua Boateng",
+"company": "Baraka Money",
+"country": "gh",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "9BPLR7K9",
+"name": "Mandla Zulu",
+"company": "Mizani Money",
+"country": "za",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "AYRVOIZD",
+"name": "Wekesa Mwangi",
+"company": "Amani Wallet",
+"country": "ke",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "6NODPFOC",
+"name": "Akello Kyomuhendo",
+"company": "Pamoja Wallet",
+"country": "ug",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "FMNNMCTA",
+"name": "Ayanda Nkosi",
+"company": "Sabi Credit",
+"country": "za",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "DU6J064E",
+"name": "Zainab Abubakar",
+"company": "Duka Money",
+"country": "ng",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "6AXJ1YF6",
+"name": "Okello Okot",
+"company": "Mto Capital",
+"country": "ug",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Q5O0FME1",
+"name": "Chidi Ibrahim",
+"company": "Tumaini Pay",
+"country": "ng",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "IZMLG9U5",
+"name": "Akinyi Nyambura",
+"company": "Jua Pay",
+"country": "ke",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "M3EFMKKB",
+"name": "Nyokabi Koech",
+"company": "Kilele Pay",
+"country": "ke",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "88IYJENM",
+"name": "Mussa Mbwambo",
+"company": "Asili Wallet",
+"country": "tz",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "PG1E2HJ1",
+"name": "Segun Abubakar",
+"company": "Baraka Wallet",
+"country": "ng",
+"category": "fintech",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "1QRAWJZD",
+"name": "Segun Adebayo",
+"company": "Ayo Credit",
+"country": "ng",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "9CF96766",
+"name": "Muthoni Gitau",
+"company": "Bahari Credit",
+"country": "ke",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "V2GQFRHQ",
+"name": "Jeptoo Kiprotich",
+"company": "Tumaini Harvest",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "3Y9RALNW",
+"name": "Tumusiime Nakitende",
+"company": "Nyota Agro",
+"country": "ug",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "9LL6HKHO",
+"name": "Yonas Mekonnen",
+"company": "Sauti Fresh",
+"country": "et",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "YQL5TO0Y",
+"name": "Barasa Mwangi",
+"company": "Ayo Fresh",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "OU22JNBP",
+"name": "Kato Nakitende",
+"company": "Kilele Harvest",
+"country": "ug",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "0V3OJIPJ",
+"name": "Jeptoo Auma",
+"company": "Kesho Foods",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "22W2H8ML",
+"name": "Uwase Kamanzi",
+"company": "Nuru Fresh",
+"country": "rw",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "PVV14MLC",
+"name": "Nakato Nakitende",
+"company": "Hewa Farms",
+"country": "ug",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZSWNJJR0",
+"name": "Wekesa Ndungu",
+"company": "Safari Fresh",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "775W09EC",
+"name": "Wanjiru Auma",
+"company": "Shamba Harvest",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "Q2NRWKGP",
+"name": "Jeptoo Nyambura",
+"company": "Tumaini Fresh",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "4O89GRUE",
+"name": "Omondi Koech",
+"company": "Nuru Farms",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "HB4UJS1M",
+"name": "Chiamaka Abubakar",
+"company": "Nyota Harvest",
+"country": "ng",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "EPIYNUA9",
+"name": "Wanjiru Wanjala",
+"company": "Kora Foods",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "5J3MCQIM",
+"name": "Nyokabi Nyambura",
+"company": "Asili Farms",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "GSYF19WF",
+"name": "Naledi Dlamini",
+"company": "Kora Agro",
+"country": "za",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0ODITWRS",
+"name": "Njeri Owino",
+"company": "Tano Agro",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0Q1J317T",
+"name": "Funmilayo Okafor",
+"company": "Amani Harvest",
+"country": "ng",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "YYHY02ZS",
+"name": "Efua Owusu",
+"company": "Bahari Agro",
+"country": "gh",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "SI23MR60",
+"name": "Kiptoo Owino",
+"company": "Nyota Fresh",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "VWLZ2NEP",
+"name": "Otieno Rotich",
+"company": "Baraka Agro",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "27ZVNKN3",
+"name": "Nshuti Nkurunziza",
+"company": "Haba Foods",
+"country": "rw",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "74WRSL2V",
+"name": "Efua Darko",
+"company": "Mizani Care",
+"country": "gh",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "7VDDM1R4",
+"name": "Tumusiime Atuhaire",
+"company": "Nuru Care",
+"country": "ug",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "FYDLUA0K",
+"name": "Emeka Okonkwo",
+"company": "Kilele Wellness",
+"country": "ng",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "GI00S8I9",
+"name": "Odhiambo Achieng",
+"company": "Kazi Med",
+"country": "ke",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "IOV4CZFE",
+"name": "Kojo Darko",
+"company": "Zuri Care",
+"country": "gh",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "BXO9LWZH",
+"name": "Mukamana Uwimana",
+"company": "Kazi Care",
+"country": "rw",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "PB5FWTX9",
+"name": "Barasa Rotich",
+"company": "Kilele Med",
+"country": "ke",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "K53Y8HOM",
+"name": "Muthoni Langat",
+"company": "Nuru Wellness",
+"country": "ke",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "NKXRGQQB",
+"name": "Gatete Mutesi",
+"company": "Mbegu Health",
+"country": "rw",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "LUG4SWU4",
+"name": "Chidi Okonkwo",
+"company": "Mbegu Wellness",
+"country": "ng",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ULFWD5QY",
+"name": "Omondi Kariuki",
+"company": "Kora Med",
+"country": "ke",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "GUP6O7T3",
+"name": "Mutua Mutiso",
+"company": "Upepo Clinic",
+"country": "ke",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "ELD210SO",
+"name": "Hakizimana Kamanzi",
+"company": "Mwanga Clinic",
+"country": "rw",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "CJUXVCSO",
+"name": "Zainab Okonkwo",
+"company": "Upepo Wellness",
+"country": "ng",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "QLIG9VX6",
+"name": "Kioko Ochieng",
+"company": "Nyota Med",
+"country": "ke",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "K7NWEK8W",
+"name": "Umutoni Mugabo",
+"company": "Pamoja Clinic",
+"country": "rw",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "RNP5JMLS",
+"name": "Kidus Tadesse",
+"company": "Haba Care",
+"country": "et",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "QFT40TI6",
+"name": "Aisha Adebayo",
+"company": "Mavuno Care",
+"country": "ng",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "MYJ6BW2I",
+"name": "Ngozi Abubakar",
+"company": "Pamoja Wellness",
+"country": "ng",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "WM163HG0",
+"name": "Bello Okafor",
+"company": "Pamoja Med",
+"country": "ng",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "GTYP3P92",
+"name": "Byaruhanga Nakitende",
+"company": "Nyota Wellness",
+"country": "ug",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "IN2ZTGDU",
+"name": "Akello Okot",
+"company": "Neema Care",
+"country": "ug",
+"category": "health-care",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "8AVRV4P5",
+"name": "Moraa Mutiso",
+"company": "Tawi School",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "ERRZN5E4",
+"name": "Ssali Kyomuhendo",
+"company": "Nia School",
+"country": "ug",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "31OX4R08",
+"name": "Atieno Nyambura",
+"company": "Kesho Institute",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "GXQM6J5J",
+"name": "Kofi Darko",
+"company": "Pamoja Institute",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "MCJK6HMB",
+"name": "Kwabena Owusu",
+"company": "Mwanga Skills",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "RMF4PGHN",
+"name": "Halima Balogun",
+"company": "Safari Skills",
+"country": "ng",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "LR6OF4U5",
+"name": "Lwazi Khumalo",
+"company": "Tumaini School",
+"country": "za",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "3QFC23QQ",
+"name": "Wekesa Koech",
+"company": "Rangi Learn",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "JU4ZEQR7",
+"name": "Wanjiru Kiprotich",
+"company": "Nyota Learn",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "OXBH5IQQ",
+"name": "Kwame Darko",
+"company": "Mavuno Institute",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ANVLXY4J",
+"name": "Niyonzima Uwimana",
+"company": "Tumaini Academy",
+"country": "rw",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "QS1SSO8X",
+"name": "Zuhura Massawe",
+"company": "Zawadi Skills",
+"country": "tz",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "TAZGCXEC",
+"name": "Hakizimana Nkurunziza",
+"company": "Mizani Learn",
+"country": "rw",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "92S5AM86",
+"name": "Efua Asante",
+"company": "Rangi Academy",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Q6A5NEOX",
+"name": "Juma Mwakyusa",
+"company": "Tawi Learn",
+"country": "tz",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "SNMZ29B6",
+"name": "Habimana Nkurunziza",
+"company": "Safari Learn",
+"country": "rw",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "8F24NHWF",
+"name": "Kwabena Boateng",
+"company": "Imara Skills",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "GPFDBSW6",
+"name": "Barasa Langat",
+"company": "Mizani School",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "4LSC7IUE",
+"name": "Nansubuga Namubiru",
+"company": "Jua Academy",
+"country": "ug",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "B6KW5DXD",
+"name": "Otieno Koech",
+"company": "Ayo Skills",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "273WB6HK",
+"name": "Adhiambo Wafula",
+"company": "Tano Institute",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Y3244BKW",
+"name": "Akosua Addo",
+"company": "Kora Institute",
+"country": "gh",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "ZANF6431",
+"name": "Lwazi Mokoena",
+"company": "Mwanga Films",
+"country": "za",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "WOXZN297",
+"name": "Kiptoo Nyambura",
+"company": "Amani Films",
+"country": "ke",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "FWZST85G",
+"name": "Habimana Uwimana",
+"company": "Sauti Studios",
+"country": "rw",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "4WK3C6D1",
+"name": "Wairimu Ndungu",
+"company": "Jua Arts",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0SUQS3P4",
+"name": "Wanjiru Nyambura",
+"company": "Mto Studios",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "T3N2KIX9",
+"name": "Kagiso Zulu",
+"company": "Lumo Sound",
+"country": "za",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "1LW3NDW7",
+"name": "Nyokabi Wafula",
+"company": "Tano Arts",
+"country": "ke",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "BO6GC41P",
+"name": "Chidi Okafor",
+"company": "Mizani Media",
+"country": "ng",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "GVG19V7K",
+"name": "Mandla Botha",
+"company": "Nuru Studios",
+"country": "za",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "J6N5OW5F",
+"name": "Njeri Nyambura",
+"company": "Tumaini Films",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "V8ZTBUGV",
+"name": "Nandi Botha",
+"company": "Mavuno Films",
+"country": "za",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "WSVGQEEK",
+"name": "Akinyi Kariuki",
+"company": "Mbegu Films",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "9LHZP0TB",
+"name": "Kojo Asante",
+"company": "Bahari Sound",
+"country": "gh",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "NQT6UF1G",
+"name": "Kiprono Wanjala",
+"company": "Sabi Films",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "NN2EKRE5",
+"name": "Chebet Ochieng",
+"company": "Shamba Films",
+"country": "ke",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZEJ01CHC",
+"name": "Rehema Mrema",
+"company": "Jasiri Films",
+"country": "tz",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "38526KE0",
+"name": "Naledi Mahlangu",
+"company": "Lumo Media",
+"country": "za",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Y756WZ8K",
+"name": "Atieno Auma",
+"company": "Tumaini Arts",
+"country": "ke",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "S0NTZPNE",
+"name": "Chebet Kiprotich",
+"company": "Nyota Studios",
+"country": "ke",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "55CWKD6J",
+"name": "Ngozi Adeyemi",
+"company": "Asili Media",
+"country": "ng",
+"category": "creative-media",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "6966RGAI",
+"name": "Furaha Nyerere",
+"company": "Pamoja Sound",
+"country": "tz",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "X6AJM18A",
+"name": "Upendo Kimaro",
+"company": "Pesa Media",
+"country": "tz",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "EDRAYR0K",
+"name": "Zanele Khumalo",
+"company": "Zuri Atelier",
+"country": "za",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "C3M14Z8B",
+"name": "Mugisha Namubiru",
+"company": "Safari Beauty",
+"country": "ug",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "K329Z7MA",
+"name": "Achen Atuhaire",
+"company": "Nyota Threads",
+"country": "ug",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "57EP2BXI",
+"name": "Ifeoma Balogun",
+"company": "Jua Wear",
+"country": "ng",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "I0MGMBSI",
+"name": "Lwazi Ndlovu",
+"company": "Mavuno Label",
+"country": "za",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "BVM9N8CS",
+"name": "Kato Kyomuhendo",
+"company": "Upepo Beauty",
+"country": "ug",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZSN60IDS",
+"name": "Umutoni Bizimana",
+"company": "Ubuntu Threads",
+"country": "rw",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "64NJV6IC",
+"name": "Liya Girma",
+"company": "Ubuntu Beauty",
+"country": "et",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "52771OHM",
+"name": "Thabo Ndlovu",
+"company": "Haba Label",
+"country": "za",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "SV19EJIW",
+"name": "Mutua Owino",
+"company": "Asili Beauty",
+"country": "ke",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "3M51CIQB",
+"name": "Funmilayo Eze",
+"company": "Sauti Wear",
+"country": "ng",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "64N19QMT",
+"name": "Bello Balogun",
+"company": "Asili Atelier",
+"country": "ng",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "05B97JFN",
+"name": "Niyonzima Kamanzi",
+"company": "Zuri Label",
+"country": "rw",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "P4XI6Q9O",
+"name": "Dawit Tadesse",
+"company": "Jasiri Label",
+"country": "et",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "FW4FJIFE",
+"name": "Tumusiime Ssempala",
+"company": "Pesa Label",
+"country": "ug",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "TI0UBXX9",
+"name": "Wairimu Auma",
+"company": "Safari Atelier",
+"country": "ke",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "8TJOZJP8",
+"name": "Mussa Mrema",
+"company": "Haba Threads",
+"country": "tz",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "BWQSFEDL",
+"name": "Umutoni Uwimana",
+"company": "Upepo Atelier",
+"country": "rw",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "5V8F3BYE",
+"name": "Sipho Botha",
+"company": "Kesho Label",
+"country": "za",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "VOVX063V",
+"name": "Ngozi Adebayo",
+"company": "Tumaini Beauty",
+"country": "ng",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "O6CG458N",
+"name": "Funmilayo Ibrahim",
+"company": "Hewa Wear",
+"country": "ng",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "3X7ZCDQA",
+"name": "Furaha Massawe",
+"company": "Nuru Wear",
+"country": "tz",
+"category": "fashion-beauty",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "YRPT10WC",
+"name": "Chidi Adebayo",
+"company": "Baraka Green",
+"country": "ng",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "DOX27DDH",
+"name": "Kidus Mekonnen",
+"company": "Safari Green",
+"country": "et",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "HA0MT3OE",
+"name": "Abel Girma",
+"company": "Amani Earth",
+"country": "et",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "DP4Z9IUT",
+"name": "Byaruhanga Opio",
+"company": "Zuri Solar",
+"country": "ug",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "SZQIXHVG",
+"name": "Selam Bekele",
+"company": "Rafiki Energy",
+"country": "et",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TQZ44AI1",
+"name": "Muthoni Wanjala",
+"company": "Upepo Solar",
+"country": "ke",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZS8LPWV6",
+"name": "Liya Bekele",
+"company": "Nyota Earth",
+"country": "et",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "UIZDIWCW",
+"name": "Atim Ssempala",
+"company": "Duka Earth",
+"country": "ug",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "NM81UB3U",
+"name": "Kojo Addo",
+"company": "Kilele Earth",
+"country": "gh",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "FLT758YN",
+"name": "Habimana Mutesi",
+"company": "Jua Energy",
+"country": "rw",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "R14CD7YN",
+"name": "Aisha Okafor",
+"company": "Sabi Solar",
+"country": "ng",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "2BBV3MQ5",
+"name": "Baraka Mwakyusa",
+"company": "Mwanga Earth",
+"country": "tz",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "0PN6HU1S",
+"name": "Kagiso Khumalo",
+"company": "Nuru Green",
+"country": "za",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "1MPUJ4JZ",
+"name": "Jeptoo Rotich",
+"company": "Nia Recycle",
+"country": "ke",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "9GXUAZ43",
+"name": "Kiptoo Kimani",
+"company": "Haba Solar",
+"country": "ke",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "46SU7L9Z",
+"name": "Zanele Ndlovu",
+"company": "Tano Earth",
+"country": "za",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "MHVDRBOI",
+"name": "Kwabena Mensah",
+"company": "Kilele Energy",
+"country": "gh",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "PS8X3EYW",
+"name": "Emeka Okafor",
+"company": "Kesho Energy",
+"country": "ng",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "7KP8V1UJ",
+"name": "Jeptoo Achieng",
+"company": "Mbegu Green",
+"country": "ke",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "21HGANJG",
+"name": "Dawit Girma",
+"company": "Tano Green",
+"country": "et",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "E0ON9XHK",
+"name": "Wanjiru Langat",
+"company": "Ayo Green",
+"country": "ke",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TP3YQRSL",
+"name": "Ama Owusu",
+"company": "Upepo Green",
+"country": "gh",
+"category": "climate-environment",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "XE5XHYQ8",
+"name": "Chidi Nwosu",
+"company": "Jasiri Foundation",
+"country": "ng",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "PJI1ZMR7",
+"name": "Ssali Ssempala",
+"company": "Jasiri Trust",
+"country": "ug",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "TNF8RLSZ",
+"name": "Emeka Ibrahim",
+"company": "Neema Hub",
+"country": "ng",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "36T0HJ6N",
+"name": "Adhiambo Kariuki",
+"company": "Mavuno Trust",
+"country": "ke",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "6D5DN0M2",
+"name": "Meron Mekonnen",
+"company": "Nia Foundation",
+"country": "et",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TJQUFM82",
+"name": "Ngozi Eze",
+"company": "Jasiri Hub",
+"country": "ng",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "0E5DP7LY",
+"name": "Namuli Ssempala",
+"company": "Mto Trust",
+"country": "ug",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0XZ1W406",
+"name": "Atim Opio",
+"company": "Rangi Initiative",
+"country": "ug",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "JOC03WXV",
+"name": "Abena Mensah",
+"company": "Zuri Hub",
+"country": "gh",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "IK1UX4QW",
+"name": "Tunde Okonkwo",
+"company": "Nyota Foundation",
+"country": "ng",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "EUA1H9YX",
+"name": "Wanjiru Kariuki",
+"company": "Kilele Network",
+"country": "ke",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "T3P557YF",
+"name": "Tunde Nwosu",
+"company": "Ayo Hub",
+"country": "ng",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "WTJEI1C0",
+"name": "Njeri Kariuki",
+"company": "Baraka Network",
+"country": "ke",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "FUV0HIO9",
+"name": "Tunde Chukwu",
+"company": "Duka Network",
+"country": "ng",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "I4VDF0OP",
+"name": "Njeri Mutiso",
+"company": "Safari Foundation",
+"country": "ke",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "7ZT8TGCM",
+"name": "Akosua Appiah",
+"company": "Bahari Trust",
+"country": "gh",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "MJXAH9O2",
+"name": "Barasa Gitau",
+"company": "Asili Trust",
+"country": "ke",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "V4ILDUYJ",
+"name": "Shabani Mbwambo",
+"company": "Kazi Trust",
+"country": "tz",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "LNE1VGPR",
+"name": "Upendo Mwakyusa",
+"company": "Amani Initiative",
+"country": "tz",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "BJDCL9WA",
+"name": "Moraa Ochieng",
+"company": "Tano Network",
+"country": "ke",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "RRLOYUOW",
+"name": "Abena Appiah",
+"company": "Shamba Initiative",
+"country": "gh",
+"category": "community-impact",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "CCYCFHHZ",
+"name": "Jeptoo Kimani",
+"company": "Zuri Trust",
+"country": "ke",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "T64924R5",
+"name": "Habimana Mugabo",
+"company": "Shamba Mart",
+"country": "rw",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "HUU0UO0K",
+"name": "Makena Rotich",
+"company": "Amani Mart",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "6K9IHFUB",
+"name": "Byaruhanga Ssempala",
+"company": "Mavuno Shop",
+"country": "ug",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "W9J7V9KJ",
+"name": "Uwase Nkurunziza",
+"company": "Zawadi Market",
+"country": "rw",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "AYTBBFDJ",
+"name": "Obinna Nwosu",
+"company": "Kazi Direct",
+"country": "ng",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "S7S3XSQR",
+"name": "Palesa Ndlovu",
+"company": "Jasiri Mart",
+"country": "za",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "T4E4EXN5",
+"name": "Bello Abubakar",
+"company": "Mizani Mart",
+"country": "ng",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "EI9PRRPK",
+"name": "Nyokabi Kiprotich",
+"company": "Hewa Store",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "UV2U492I",
+"name": "Barasa Ochieng",
+"company": "Mizani Store",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "0KQQIPDK",
+"name": "Bethlehem Haile",
+"company": "Jasiri Direct",
+"country": "et",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "KUY1HU91",
+"name": "Ayanda Ndlovu",
+"company": "Mbegu Store",
+"country": "za",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "45Y9F40R",
+"name": "Esi Appiah",
+"company": "Ayo Shop",
+"country": "gh",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "6YBWXMFL",
+"name": "Makena Kariuki",
+"company": "Tawi Shop",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "4OCRGCWV",
+"name": "Bongani Botha",
+"company": "Hewa Mart",
+"country": "za",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "LQLN18CX",
+"name": "Nakato Namubiru",
+"company": "Zuri Direct",
+"country": "ug",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "A02TSPKM",
+"name": "Atim Nakitende",
+"company": "Mbegu Shop",
+"country": "ug",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "0S787M0N",
+"name": "Selam Haile",
+"company": "Asili Store",
+"country": "et",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "HTMEXXSX",
+"name": "Kioko Koech",
+"company": "Jua Market",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "KWYBO8MS",
+"name": "Halima Okafor",
+"company": "Nuru Direct",
+"country": "ng",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "Q16LD121",
+"name": "Lerato Dlamini",
+"company": "Rafiki Store",
+"country": "za",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZSM0L1JU",
+"name": "Zuhura Mwakyusa",
+"company": "Bahari Store",
+"country": "tz",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "KZ0M27YL",
+"name": "Muthoni Achieng",
+"company": "Mavuno Market",
+"country": "ke",
+"category": "retail-commerce",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "HV63I8D5",
+"name": "Moraa Kiprotich",
+"company": "Sauti Lodge",
+"country": "ke",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "XAUWZ2MP",
+"name": "Iradukunda Mutesi",
+"company": "Nia Travel",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "XGAYGHPC",
+"name": "Mugisha Nakitende",
+"company": "Jua Travel",
+"country": "ug",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "U8DPCYEA",
+"name": "Odhiambo Auma",
+"company": "Lumo Lodge",
+"country": "ke",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "5RP0I4LU",
+"name": "Tunde Balogun",
+"company": "Upepo Kitchen",
+"country": "ng",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "ZDFW2HCK",
+"name": "Hakizimana Mutesi",
+"company": "Zuri Tours",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "8CQKA65L",
+"name": "Achen Kintu",
+"company": "Ayo Lodge",
+"country": "ug",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "SPY9404V",
+"name": "Efua Addo",
+"company": "Amani Kitchen",
+"country": "gh",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "SGD8EMXC",
+"name": "Habimana Kamanzi",
+"company": "Asili Lodge",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "H72A9EF1",
+"name": "Zuhura Mbwambo",
+"company": "Neema Kitchen",
+"country": "tz",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "JLYN0GHT",
+"name": "Ayanda Mokoena",
+"company": "Kazi Kitchen",
+"country": "za",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "0HFVEDIQ",
+"name": "Lwazi Dlamini",
+"company": "Zawadi Kitchen",
+"country": "za",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "OR1ERNAB",
+"name": "Halima Mwakyusa",
+"company": "Nyota Stays",
+"country": "tz",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "SGXZINVC",
+"name": "Gatete Bizimana",
+"company": "Lumo Tours",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "DYPFB8SF",
+"name": "Bethlehem Alemu",
+"company": "Nuru Stays",
+"country": "et",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "A2NNMZOM",
+"name": "Ingabire Mutesi",
+"company": "Kilele Travel",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "AS86Y79Z",
+"name": "Uwase Mugabo",
+"company": "Hewa Tours",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "62UAAOVQ",
+"name": "Thabo Zulu",
+"company": "Baraka Stays",
+"country": "za",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "E8ML399O",
+"name": "Nansubuga Nakitende",
+"company": "Amani Stays",
+"country": "ug",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "HQTR5JR9",
+"name": "Kibet Kiprotich",
+"company": "Mwanga Lodge",
+"country": "ke",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TW5OLYQY",
+"name": "Hakizimana Bizimana",
+"company": "Ayo Travel",
+"country": "rw",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "RMN5NDG2",
+"name": "Nafula Owino",
+"company": "Mto Stays",
+"country": "ke",
+"category": "tourism-hospitality",
+"stage": "Established",
+"photo": null
+}
+]

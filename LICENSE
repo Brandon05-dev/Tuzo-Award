@@ -1,0 +1,45 @@
+PROPRIETARY LICENSE
+
+Copyright (c) 2026 Brantech Solutions
+All rights reserved.
+
+1. Definitions
+
+   "Software" means the original source code, design, artwork and
+   documentation in this repository, including the Tuzo name and logo.
+   "Owner" means the copyright holder named above.
+
+2. Restrictions
+
+   Except by law, or with the Owner's prior written permission, no one may use,
+   copy, modify, publish, distribute, sublicense, sell or deploy the Software,
+   or create works derived from it. Access to this repository does not grant
+   any other right.
+
+3. Material not covered
+
+   This license does not cover:
+
+   a. city photographs, which are under the Creative Commons licenses listed in
+      src/features/tuzo/content/places.json; and
+   b. third-party software, fonts and other dependencies, which are under their
+      own licenses.
+
+   Nothing in this license limits rights granted by those other licenses.
+
+4. Sample content
+
+   All nominees, businesses, winners, votes and figures in the Software are
+   invented for demonstration. Any likeness to a real person or business is a
+   coincidence.
+
+5. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. Limitation of liability
+
+   TO THE EXTENT PERMITTED BY LAW, THE OWNER IS NOT LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

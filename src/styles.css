@@ -1,0 +1,502 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "@fontsource-variable/red-hat-display";
+@import "@fontsource-variable/red-hat-text";
+
+/* Inside the installed app only. */
+@custom-variant app (@media (display-mode: standalone));
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-gold: var(--gold);
+  --font-display: "Red Hat Display Variable", "Red Hat Display", system-ui, sans-serif;
+  --font-sans: "Red Hat Text Variable", "Red Hat Text", system-ui, sans-serif;
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-line: var(--ink-line);
+  --color-cream: var(--cream);
+  --color-gold-deep: var(--gold-deep);
+}
+
+:root {
+  --radius: 0.625rem;
+  --ink: oklch(0.235 0.045 265);
+  --ink-soft: oklch(0.29 0.05 265);
+  --ink-line: oklch(0.37 0.05 265);
+  --cream: oklch(0.977 0.014 85);
+  --gold: oklch(0.78 0.125 82);
+  --gold-deep: oklch(0.52 0.1 75);
+  --background: oklch(1 0 0);
+  --foreground: var(--ink);
+  --card: oklch(1 0 0);
+  --card-foreground: var(--ink);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--ink);
+  --primary: var(--gold);
+  --primary-foreground: var(--ink);
+  --secondary: var(--cream);
+  --secondary-foreground: var(--ink);
+  --muted: var(--cream);
+  --muted-foreground: oklch(0.45 0.02 265);
+  --accent: var(--cream);
+  --accent-foreground: var(--ink);
+  --destructive: oklch(0.55 0.2 27);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.91 0.012 85);
+  --input: oklch(0.84 0.016 85);
+  --ring: var(--gold-deep);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.984 0.003 247.858);
+  --sidebar-foreground: oklch(0.129 0.042 264.695);
+  --sidebar-primary: oklch(0.208 0.042 265.755);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.968 0.007 247.896);
+  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-border: oklch(0.929 0.013 255.508);
+  --sidebar-ring: oklch(0.704 0.04 256.788);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    text-size-adjust: 100%;
+    /* Every size is in rem, so large desktop and 4K screens scale the whole layout up together. */
+    font-size: max(100%, 0.82vw);
+  }
+
+  ::selection {
+    background: var(--gold);
+    color: var(--ink);
+  }
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @variant sm {
+    padding-inline: 2rem;
+  }
+}
+
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    color 150ms;
+}
+
+@utility btn-gold {
+  background: var(--gold);
+  color: var(--ink);
+  &:hover {
+    background: oklch(0.87 0.15 85);
+  }
+}
+
+@utility btn-ink {
+  background: var(--ink);
+  color: oklch(1 0 0);
+  &:hover {
+    background: var(--ink-line);
+  }
+}
+
+@utility btn-line {
+  border-color: var(--input);
+  color: var(--ink);
+  &:hover {
+    border-color: var(--ink);
+  }
+}
+
+@utility btn-line-light {
+  border-color: oklch(1 0 0 / 35%);
+  color: oklch(1 0 0);
+  &:hover {
+    border-color: oklch(1 0 0);
+  }
+}
+
+/* Tuzo's horizon: a dome, like the sun rising behind the trophy. */
+@utility slant {
+  clip-path: ellipse(50% 100% at 50% 100%);
+}
+
+@utility slant-left {
+  @variant sm {
+    clip-path: ellipse(100% 150% at 100% 50%);
+  }
+}
+
+/* The rounded tab of the section separator. */
+@utility sep-tab {
+  border-radius: 0 0 999px 999px;
+}
+
+/* White working surface for forms, cards and panels. */
+@utility panel {
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 4px);
+  background: oklch(1 0 0);
+  box-shadow:
+    0 1px 2px oklch(0.235 0.045 265 / 5%),
+    0 8px 24px oklch(0.235 0.045 265 / 5%);
+}
+
+@utility dash-card {
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 4px);
+  background: oklch(1 0 0);
+  box-shadow: 0 1px 2px oklch(0.235 0.045 265 / 5%);
+}
+
+/* The curved horizon on the right of a hero, and the accent edge that shows behind it. */
+@utility hero-slant {
+  clip-path: ellipse(100% 140% at 100% 50%);
+}
+
+@utility page-slant {
+  clip-path: ellipse(100% 140% at 100% 50%);
+}
+
+@utility page-slant-photo {
+  @variant lg {
+    clip-path: ellipse(100% 140% at 100% 50%);
+  }
+}
+
+@utility cut {
+  clip-path: inset(0 round 0 0 3rem 0);
+}
+
+/* Paper pieces for the vote milestone message. They stay out of sight unless they can move. */
+.confetti {
+  position: absolute;
+  top: 0;
+  width: 0.5rem;
+  height: 0.8rem;
+  opacity: 0;
+}
+@keyframes confetti {
+  from {
+    opacity: 1;
+    translate: 0 -1rem;
+  }
+  to {
+    opacity: 0;
+    translate: 0 12rem;
+    rotate: 540deg;
+  }
+}
+
+/* Motion. Everything here is off for people who ask their device for less movement. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 1rem;
+  }
+}
+@keyframes hero-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes hero-drift {
+  to {
+    scale: 1.08;
+  }
+}
+@keyframes marquee {
+  to {
+    translate: -50% 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .confetti {
+    animation: confetti 2400ms ease-in 2 both;
+  }
+  .rise {
+    animation: rise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+  .hero-slide {
+    animation:
+      hero-in 1200ms ease-out,
+      hero-drift 8s ease-out forwards;
+  }
+  .marquee-track {
+    animation: marquee 55s linear infinite;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  .panel:is(a),
+  a > .panel,
+  li.panel {
+    transition:
+      translate 200ms,
+      border-color 200ms,
+      box-shadow 200ms;
+    &:hover {
+      translate: 0 -3px;
+      box-shadow: 0 12px 32px oklch(0.235 0.045 265 / 12%);
+    }
+  }
+  /* Sections rise into place as they scroll up. Browsers without scroll timelines just show them. */
+  @supports (animation-timeline: view()) {
+    .reveal > *,
+    .reveal :is(ul, ol, dl) > :is(li, div) {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 9rem;
+    }
+  }
+}
+
+/* Two-column cards on small phones: long words break with a hyphen rather than spill out. */
+@media (width < 30rem) {
+  dt,
+  dd,
+  li {
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    min-width: 0;
+  }
+}
+
+/* Data tables: a real table from 48rem, a stack of labelled cards below it. */
+.card-table td {
+  padding: 0.75rem 1rem;
+}
+@media (width < 48rem) {
+  .card-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .card-table table,
+  .card-table tbody,
+  .card-table tr,
+  .card-table td {
+    display: block;
+  }
+  .card-table tr {
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: calc(var(--radius) + 4px);
+    background: oklch(1 0 0);
+  }
+  .card-table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    padding: 0.5rem 0;
+    overflow-wrap: anywhere;
+    text-align: right;
+  }
+  .card-table td:first-child {
+    text-align: left;
+  }
+  .card-table td:not(:first-child)[data-label]:not([data-label=""])::before {
+    content: attr(data-label);
+    flex-shrink: 0;
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+  }
+}
+
+@page {
+  margin: 10mm;
+}
+@media print {
+  /* Fits the sponsor summary on one sheet of A4. */
+  .report {
+    zoom: 0.72;
+  }
+  header,
+  footer,
+  aside,
+  button,
+  .no-print,
+  [role="note"] {
+    display: none !important;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}
+
+/* The installed app, and the tab bar on phones and tablets. */
+:root {
+  --tabs: env(safe-area-inset-bottom);
+}
+@media (width < 64rem) {
+  :root:has(.tab-bar) {
+    --tabs: calc(4rem + 1px + env(safe-area-inset-bottom));
+  }
+  body:has(.tab-bar) {
+    padding-bottom: var(--tabs);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:active {
+    scale: 0.97;
+  }
+}
+@media print {
+  body:has(.tab-bar) {
+    padding-bottom: 0;
+  }
+}
+.app-splash {
+  display: none;
+}
+@media (display-mode: standalone) {
+  .app-splash {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: grid;
+    place-items: center;
+    background: var(--ink);
+    pointer-events: none;
+    animation: app-splash 300ms ease-out 700ms forwards;
+  }
+  button,
+  nav {
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+@media (display-mode: standalone) and (prefers-reduced-motion: reduce) {
+  .app-splash {
+    display: none;
+  }
+}
+@keyframes app-splash {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

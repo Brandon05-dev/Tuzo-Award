@@ -1,0 +1,115 @@
+{
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "intro": "This site is run by Brantech Solutions (\"Brantech\", \"we\") as a demonstration of Tuzo, its awards platform. The Tuzo Awards shown here are a sample event: every nominee, business, vote and figure is made up.",
+  "blocks": [
+   {
+    "type": "h2",
+    "text": "1. What this site keeps"
+   },
+   {
+    "type": "p",
+    "text": "The site has no database. Anything you type, such as a vote, a nomination, a ticket order or a message, is saved only in your own browser so the demo works as you click through it. It is never sent to us or to anyone else."
+   },
+   {
+    "type": "h2",
+    "text": "2. Clearing your data"
+   },
+   {
+    "type": "p",
+    "text": "To remove everything the demo has saved, clear this site's data in your browser settings, or use the reset button in the admin dashboard."
+   },
+   {
+    "type": "h2",
+    "text": "3. Payments"
+   },
+   {
+    "type": "p",
+    "text": "No payment is ever taken. Payment screens are part of the demo and do not connect to any payment provider."
+   },
+   {
+    "type": "h2",
+    "text": "4. Cookies and analytics"
+   },
+   {
+    "type": "p",
+    "text": "We don't use advertising cookies. Our hosting provider may keep standard server logs, such as IP addresses and request times, to keep the site running."
+   },
+   {
+    "type": "h2",
+    "text": "5. Contact"
+   },
+   {
+    "type": "p",
+    "text": "Questions about this policy can be sent through the Contact page."
+   }
+  ]
+ },
+ "terms-of-use": {
+  "title": "Terms of Use",
+  "intro": "This site is run by Brantech Solutions (\"Brantech\", \"we\") as a demonstration of Tuzo, its awards platform. The Tuzo Awards shown here are a sample event: every nominee, business, vote and figure is made up.",
+  "blocks": [
+   {
+    "type": "h2",
+    "text": "Using this site"
+   },
+   {
+    "type": "ol",
+    "items": [
+     "This site is a demonstration. Nothing on it is an offer, a real vote, a real ticket or a real award.",
+     "All names, businesses, photographs and figures are invented. Any likeness to a real person or business is a coincidence.",
+     "You may look around, try every feature and share links to the site.",
+     "Don't try to break, overload or copy the site's code or design.",
+     "The Tuzo name, logo and design belong to Brantech Solutions."
+    ]
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "title": "Terms & Conditions",
+  "intro": "This site is run by Brantech Solutions (\"Brantech\", \"we\") as a demonstration of Tuzo, its awards platform. The Tuzo Awards shown here are a sample event: every nominee, business, vote and figure is made up.",
+  "blocks": [
+   {
+    "type": "h2",
+    "text": "1. The demonstration"
+   },
+   {
+    "type": "p",
+    "text": "The Tuzo Awards are a sample event. Rules, dates, prices and prizes on this site show how Tuzo can be set up for an awards programme, and they don't bind anyone."
+   },
+   {
+    "type": "h2",
+    "text": "2. Sample voting rules"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Voting is open to everyone, with no account needed.",
+     "Each vote costs KES 20, or the same in another currency.",
+     "Votes count for 40% of the result, and the judges' scores for 60%.",
+     "Votes that look automated are held for review."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "3. Sample ticket terms"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Tickets are sent as a QR code and scanned once at the door.",
+     "Tickets can be passed to someone else by changing the guest name.",
+     "Refunds are given only if the event is cancelled."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "4. Liability"
+   },
+   {
+    "type": "p",
+    "text": "The site is provided as it is, for demonstration only. Brantech Solutions is not responsible for decisions made on the basis of the sample content."
+   }
+  ]
+ }
+}

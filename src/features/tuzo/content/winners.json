@@ -1,0 +1,155 @@
+[
+ {
+  "year": 2025,
+  "groups": [
+   {
+    "label": "Established",
+    "people": [
+     {
+      "name": "Emeka Nwosu",
+      "company": "Haba Network"
+     },
+     {
+      "name": "Neema Lyimo",
+      "company": "Asili Energy"
+     },
+     {
+      "name": "Dawit Haile",
+      "company": "Sauti Credit"
+     },
+     {
+      "name": "Nansubuga Okot",
+      "company": "Neema Foundation"
+     },
+     {
+      "name": "Mugisha Kyomuhendo",
+      "company": "Mbegu Wear"
+     },
+     {
+      "name": "Kamau Wanjala",
+      "company": "Kora Holdings"
+     },
+     {
+      "name": "Nshuti Uwimana",
+      "company": "Shamba Ventures"
+     },
+     {
+      "name": "Nafula Wafula",
+      "company": "Asili Works"
+     },
+     {
+      "name": "Furaha Shirima",
+      "company": "Imara School"
+     },
+     {
+      "name": "Tesfaye Alemu",
+      "company": "Hewa Skills"
+     },
+     {
+      "name": "Nandi Nkosi",
+      "company": "Kazi Works"
+     },
+     {
+      "name": "Chebet Ndungu",
+      "company": "Duka Trust"
+     }
+    ]
+   },
+   {
+    "label": "Rising",
+    "people": [
+     {
+      "name": "Yaw Appiah",
+      "company": "Amani Threads"
+     },
+     {
+      "name": "Palesa Mahlangu",
+      "company": "Tawi Agro"
+     },
+     {
+      "name": "Kibet Kimani",
+      "company": "Mizani Travel"
+     },
+     {
+      "name": "Moraa Auma",
+      "company": "Jasiri Labs"
+     },
+     {
+      "name": "Chebet Rotich",
+      "company": "Pamoja Systems"
+     },
+     {
+      "name": "Namuli Kyomuhendo",
+      "company": "Nuru Media"
+     },
+     {
+      "name": "Barasa Mutiso",
+      "company": "Kazi Hub"
+     },
+     {
+      "name": "Nandi Ndlovu",
+      "company": "Haba Tours"
+     },
+     {
+      "name": "Makena Koech",
+      "company": "Shamba Kitchen"
+     },
+     {
+      "name": "Ama Asante",
+      "company": "Neema Ventures"
+     },
+     {
+      "name": "Yaw Boateng",
+      "company": "Amani Agro"
+     },
+     {
+      "name": "Kiptoo Kiprotich",
+      "company": "Ubuntu Films"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "year": 2024,
+  "groups": [
+   {
+    "label": null,
+    "people": [
+     {
+      "name": "Bongani Mahlangu",
+      "company": "Mavuno Fresh"
+     },
+     {
+      "name": "Funmilayo Adebayo",
+      "company": "Hewa Works"
+     },
+     {
+      "name": "Dawit Bekele",
+      "company": "Haba Holdings"
+     },
+     {
+      "name": "Moraa Mwangi",
+      "company": "Hewa Holdings"
+     },
+     {
+      "name": "Shabani Mwakyusa",
+      "company": "Tawi Studios"
+     },
+     {
+      "name": "Lerato Zulu",
+      "company": "Shamba Hub"
+     },
+     {
+      "name": "Mukamana Nkurunziza",
+      "company": "Kilele Foods"
+     },
+     {
+      "name": "Yaw Addo",
+      "company": "Tumaini Wear"
+     }
+    ]
+   }
+  ]
+ }
+]

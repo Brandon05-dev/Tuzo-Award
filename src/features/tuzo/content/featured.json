@@ -1,0 +1,128 @@
+[
+{
+"id": "1LH2N7RB",
+"name": "Mukamana Bizimana",
+"company": "Kesho Group",
+"country": "rw",
+"category": "young-entrepreneur",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "P0V5N1UW",
+"name": "Namuli Nakitende",
+"company": "Nuru Digital",
+"country": "ug",
+"category": "tech-innovation",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "TQIN2B27",
+"name": "Mutua Achieng",
+"company": "Mavuno Wallet",
+"country": "ke",
+"category": "fintech",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "V2GQFRHQ",
+"name": "Jeptoo Kiprotich",
+"company": "Tumaini Harvest",
+"country": "ke",
+"category": "agriculture-food",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "74WRSL2V",
+"name": "Efua Darko",
+"company": "Mizani Care",
+"country": "gh",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "8AVRV4P5",
+"name": "Moraa Mutiso",
+"company": "Tawi School",
+"country": "ke",
+"category": "learning-skills",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "ZANF6431",
+"name": "Lwazi Mokoena",
+"company": "Mwanga Films",
+"country": "za",
+"category": "creative-media",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "EDRAYR0K",
+"name": "Zanele Khumalo",
+"company": "Zuri Atelier",
+"country": "za",
+"category": "fashion-beauty",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "YRPT10WC",
+"name": "Chidi Adebayo",
+"company": "Baraka Green",
+"country": "ng",
+"category": "climate-environment",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "XE5XHYQ8",
+"name": "Chidi Nwosu",
+"company": "Jasiri Foundation",
+"country": "ng",
+"category": "community-impact",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "T64924R5",
+"name": "Habimana Mugabo",
+"company": "Shamba Mart",
+"country": "rw",
+"category": "retail-commerce",
+"stage": "Established",
+"photo": null
+},
+{
+"id": "HV63I8D5",
+"name": "Moraa Kiprotich",
+"company": "Sauti Lodge",
+"country": "ke",
+"category": "tourism-hospitality",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "M9K360SX",
+"name": "Abena Asante",
+"company": "Sauti Labs",
+"country": "gh",
+"category": "tech-innovation",
+"stage": "Rising",
+"photo": null
+},
+{
+"id": "FYDLUA0K",
+"name": "Emeka Okonkwo",
+"company": "Kilele Wellness",
+"country": "ng",
+"category": "health-care",
+"stage": "Established",
+"photo": null
+}
+]
