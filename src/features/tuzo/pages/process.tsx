@@ -132,7 +132,7 @@ export function ProcessPage() {
             <Link to="/nominate" className="btn btn-gold">
               Nominate for 2027
             </Link>
-            <Link to="/have-it-all" className="btn btn-line-light">
+            <Link to="/recognition" className="btn btn-line-light">
               What winners receive
             </Link>
           </div>

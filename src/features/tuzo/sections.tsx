@@ -240,7 +240,7 @@ export function PlatformFeatures() {
           to grow.
         </p>
         <Link
-          to="/have-it-all"
+          to="/recognition"
           className="btn btn-gold relative mt-6 self-start sm:mb-2 lg:mb-64 xl:mb-60"
         >
           What winners receive <ArrowRight aria-hidden="true" className="size-4" />

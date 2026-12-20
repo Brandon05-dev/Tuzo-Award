@@ -42,7 +42,7 @@ const nav = [
   { to: "/categories", label: "Categories", Icon: LayoutGrid },
   { to: "/nominate", label: "Nominate", Icon: Award },
   { to: "/award-process", label: "Process", Icon: ListChecks },
-  { to: "/have-it-all", label: "Recognition", Icon: Medal },
+  { to: "/recognition", label: "Recognition", Icon: Medal },
   { to: "/vote", label: "Vote", Icon: Vote },
   { to: "/events", label: "Events", Icon: CalendarDays },
   { to: "/previous-winners", label: "Winners", Icon: Trophy },
@@ -330,7 +330,7 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
-              <Link to="/have-it-all" className={footerLink}>
+              <Link to="/recognition" className={footerLink}>
                 What winners receive
               </Link>
             </li>

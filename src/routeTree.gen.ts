@@ -16,13 +16,13 @@ import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AwardProcessRouteImport } from './routes/award-process'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EventsRouteImport } from './routes/events'
-import { Route as HaveItAllRouteImport } from './routes/have-it-all'
 import { Route as MediaRouteImport } from './routes/media'
 import { Route as NominateRouteImport } from './routes/nominate'
 import { Route as PhotoCreditsRouteImport } from './routes/photo-credits'
 import { Route as PortalRouteImport } from './routes/portal'
 import { Route as PreviousWinnersRouteImport } from './routes/previous-winners'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
+import { Route as RecognitionRouteImport } from './routes/recognition'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as TermsOfUseRouteImport } from './routes/terms-of-use'
 import { Route as TicketsRouteImport } from './routes/tickets'
@@ -70,11 +70,6 @@ const EventsRoute = EventsRouteImport.update({
   path: '/events',
   getParentRoute: () => rootRouteImport,
 } as any)
-const HaveItAllRoute = HaveItAllRouteImport.update({
-  id: '/have-it-all',
-  path: '/have-it-all',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const MediaRoute = MediaRouteImport.update({
   id: '/media',
   path: '/media',
@@ -103,6 +98,11 @@ const PreviousWinnersRoute = PreviousWinnersRouteImport.update({
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
   id: '/privacy-policy',
   path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RecognitionRoute = RecognitionRouteImport.update({
+  id: '/recognition',
+  path: '/recognition',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
@@ -169,13 +169,13 @@ export interface FileRoutesByFullPath {
   '/award-process': typeof AwardProcessRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
-  '/have-it-all': typeof HaveItAllRoute
   '/media': typeof MediaRoute
   '/nominate': typeof NominateRoute
   '/photo-credits': typeof PhotoCreditsRoute
   '/portal': typeof PortalRoute
   '/previous-winners': typeof PreviousWinnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/recognition': typeof RecognitionRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/terms-of-use': typeof TermsOfUseRoute
   '/tickets': typeof TicketsRoute
@@ -196,13 +196,13 @@ export interface FileRoutesByTo {
   '/award-process': typeof AwardProcessRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
-  '/have-it-all': typeof HaveItAllRoute
   '/media': typeof MediaRoute
   '/nominate': typeof NominateRoute
   '/photo-credits': typeof PhotoCreditsRoute
   '/portal': typeof PortalRoute
   '/previous-winners': typeof PreviousWinnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/recognition': typeof RecognitionRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/terms-of-use': typeof TermsOfUseRoute
   '/tickets': typeof TicketsRoute
@@ -224,13 +224,13 @@ export interface FileRoutesById {
   '/award-process': typeof AwardProcessRoute
   '/contact': typeof ContactRoute
   '/events': typeof EventsRoute
-  '/have-it-all': typeof HaveItAllRoute
   '/media': typeof MediaRoute
   '/nominate': typeof NominateRoute
   '/photo-credits': typeof PhotoCreditsRoute
   '/portal': typeof PortalRoute
   '/previous-winners': typeof PreviousWinnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
+  '/recognition': typeof RecognitionRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/terms-of-use': typeof TermsOfUseRoute
   '/tickets': typeof TicketsRoute
@@ -253,13 +253,13 @@ export interface FileRouteTypes {
     | '/award-process'
     | '/contact'
     | '/events'
-    | '/have-it-all'
     | '/media'
     | '/nominate'
     | '/photo-credits'
     | '/portal'
     | '/previous-winners'
     | '/privacy-policy'
+    | '/recognition'
     | '/terms-and-conditions'
     | '/terms-of-use'
     | '/tickets'
@@ -280,13 +280,13 @@ export interface FileRouteTypes {
     | '/award-process'
     | '/contact'
     | '/events'
-    | '/have-it-all'
     | '/media'
     | '/nominate'
     | '/photo-credits'
     | '/portal'
     | '/previous-winners'
     | '/privacy-policy'
+    | '/recognition'
     | '/terms-and-conditions'
     | '/terms-of-use'
     | '/tickets'
@@ -307,13 +307,13 @@ export interface FileRouteTypes {
     | '/award-process'
     | '/contact'
     | '/events'
-    | '/have-it-all'
     | '/media'
     | '/nominate'
     | '/photo-credits'
     | '/portal'
     | '/previous-winners'
     | '/privacy-policy'
+    | '/recognition'
     | '/terms-and-conditions'
     | '/terms-of-use'
     | '/tickets'
@@ -335,13 +335,13 @@ export interface RootRouteChildren {
   AwardProcessRoute: typeof AwardProcessRoute
   ContactRoute: typeof ContactRoute
   EventsRoute: typeof EventsRoute
-  HaveItAllRoute: typeof HaveItAllRoute
   MediaRoute: typeof MediaRoute
   NominateRoute: typeof NominateRoute
   PhotoCreditsRoute: typeof PhotoCreditsRoute
   PortalRoute: typeof PortalRoute
   PreviousWinnersRoute: typeof PreviousWinnersRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
+  RecognitionRoute: typeof RecognitionRoute
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   TermsOfUseRoute: typeof TermsOfUseRoute
   TicketsRoute: typeof TicketsRoute
@@ -406,13 +406,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EventsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/have-it-all': {
-      id: '/have-it-all'
-      path: '/have-it-all'
-      fullPath: '/have-it-all'
-      preLoaderRoute: typeof HaveItAllRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/media': {
       id: '/media'
       path: '/media'
@@ -453,6 +446,13 @@ declare module '@tanstack/react-router' {
       path: '/privacy-policy'
       fullPath: '/privacy-policy'
       preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/recognition': {
+      id: '/recognition'
+      path: '/recognition'
+      fullPath: '/recognition'
+      preLoaderRoute: typeof RecognitionRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/terms-and-conditions': {
@@ -543,13 +543,13 @@ const rootRouteChildren: RootRouteChildren = {
   AwardProcessRoute: AwardProcessRoute,
   ContactRoute: ContactRoute,
   EventsRoute: EventsRoute,
-  HaveItAllRoute: HaveItAllRoute,
   MediaRoute: MediaRoute,
   NominateRoute: NominateRoute,
   PhotoCreditsRoute: PhotoCreditsRoute,
   PortalRoute: PortalRoute,
   PreviousWinnersRoute: PreviousWinnersRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
+  RecognitionRoute: RecognitionRoute,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
   TermsOfUseRoute: TermsOfUseRoute,
   TicketsRoute: TicketsRoute,

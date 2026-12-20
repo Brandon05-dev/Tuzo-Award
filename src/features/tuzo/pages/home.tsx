@@ -401,7 +401,7 @@ function Recognition() {
             })}
           </dl>
           <Link
-            to="/have-it-all"
+            to="/recognition"
             className="flex items-center justify-between gap-4 border-t border-border px-5 py-4 font-semibold transition-colors hover:bg-gold sm:px-8"
           >
             Everything winners receive <ArrowRight aria-hidden="true" className="size-4" />

@@ -33,7 +33,7 @@ young entrepreneurs and changemakers in eight African countries.
 | Nominations        | `/nominate`                                           | Step-by-step form with story templates and reference tracking                                                     |
 | Voting             | `/vote`                                               | Vote packages priced by country, with M-Pesa, Airtel Money or card                                                |
 | Tickets            | `/events`, `/tickets`                                 | Ticket tiers, checkout and a pass with a QR code                                                                  |
-| Process and awards | `/award-process`, `/have-it-all`, `/previous-winners` | The eight phases, what winners receive, and past winners                                                          |
+| Process and awards | `/award-process`, `/recognition`, `/previous-winners` | The eight phases, what winners receive, and past winners                                                          |
 | Nominee portal     | `/portal`                                             | Votes and goals, inbox, posters, posts, certificate, judging documents and ceremony pass                          |
 | Admin dashboard    | `/admin`                                              | Nominations, judging, winners, vote checks, tickets, seating, sponsors, payments, announcements, team and reports |
 
