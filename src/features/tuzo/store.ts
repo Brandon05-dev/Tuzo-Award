@@ -226,13 +226,42 @@ const seed: State = {
 };
 
 let state: State | null = null;
+let version: string | undefined;
+
+/** A short fingerprint of the sample data: it changes whenever the sample data does. */
+function dataVersion() {
+  if (version) return version;
+  const text = JSON.stringify(seed);
+  let hash = 5381;
+  for (let index = 0; index < text.length; index++) hash = (hash * 33 + text.charCodeAt(index)) | 0;
+  version = (hash >>> 0).toString(36);
+  return version;
+}
+
+/** Clears this browser's saved demo changes, for when an old save stops a page loading. */
+export function clearSavedDemo() {
+  try {
+    localStorage.removeItem(KEY);
+  } catch {
+    // Private browsing: nothing was saved.
+  }
+  state = null;
+}
 const listeners = new Set<() => void>();
 
 function read(): State {
   if (state) return state;
   try {
     const saved = localStorage.getItem(KEY);
-    state = saved ? { ...seed, ...(JSON.parse(saved) as Partial<State>) } : seed;
+    const parsed = saved ? (JSON.parse(saved) as Partial<State> & { data?: string }) : null;
+    // Saves from an older version of the sample data can point at nominees, tiers or categories
+    // that no longer exist, so they are dropped and the demo starts fresh.
+    if (parsed?.data === dataVersion()) {
+      delete parsed.data;
+      state = { ...seed, ...parsed };
+    } else {
+      state = seed;
+    }
   } catch {
     state = seed;
   }
@@ -246,7 +275,7 @@ function write(change: Partial<State>, note?: string) {
   const log = note ? [{ at: stamp(), by, text: note }, ...now.log].slice(0, 200) : now.log;
   state = { ...now, log, ...change };
   try {
-    localStorage.setItem(KEY, JSON.stringify(state));
+    localStorage.setItem(KEY, JSON.stringify({ ...state, data: dataVersion() }));
   } catch {
     // Private browsing: keep working in memory.
   }

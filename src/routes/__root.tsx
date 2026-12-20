@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { NotFoundPage } from "../features/tuzo/pages/not-found";
 import { AppFrame, SiteTabs } from "../features/tuzo/app";
 import { SiteFooter, SiteHeader } from "../features/tuzo/shell";
+import { clearSavedDemo } from "../features/tuzo/store";
 
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
@@ -26,7 +27,8 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           This page didn't load
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+          Something went wrong. Try again, go home, or reset the demo to clear the changes saved in
+          this browser.
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -44,6 +46,15 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
           >
             Go home
           </a>
+          <button
+            onClick={() => {
+              clearSavedDemo();
+              window.location.reload();
+            }}
+            className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
+          >
+            Reset the demo
+          </button>
         </div>
       </div>
     </div>

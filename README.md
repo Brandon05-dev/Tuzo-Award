@@ -53,8 +53,8 @@ The layout adapts from 320-pixel phones to 4K displays, and respects reduced-mot
 You need [Bun](https://bun.sh/docs/installation).
 
 ```sh
-git clone https://github.com/Brandon05-dev/tuzo.git
-cd tuzo
+git clone https://github.com/Brandon05-dev/Tuzo-Award.git
+cd Tuzo-Award
 bun install
 bun --bun run dev
 ```
